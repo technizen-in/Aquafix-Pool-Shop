@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#073b55">
+<title>Aquafix Pool Shop | Your Pool Care Destination</title>
+<meta name="description" content="Aquafix Pool Shop in Mareeba, Queensland. Get in touch for swimming pool supplies and pool care enquiries.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --navy:#073b55;
+ --deep:#062c40;
+ --blue:#087fa5;
+ --cyan:#23bfd0;
+ --aqua:#b8f1ed;
+ --pale:#eaf9f8;
+ --white:#fff;
+ --ink:#18333e;
+ --muted:#637780;
+ --orange:#ffb35b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#fff;color:var(--ink);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,90%);margin:auto}
+.topbar{background:var(--deep);color:#d8f5f5;padding:9px 15px;text-align:center;font-size:11px;letter-spacing:1.7px;text-transform:uppercase}
+header{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 3px 20px #06384b12}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.brand-icon{width:45px;height:45px;background:var(--blue);border-radius:14px;display:grid;place-items:center;color:#fff;font-size:25px}
+.brand strong{font-size:21px;display:block;line-height:1.1;font-weight:800}
+.brand small{font-size:10px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+.nav-links{display:flex;gap:25px;align-items:center;font-size:13px;font-weight:700}
+.nav-links a:hover{color:var(--blue)}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 22px;background:var(--blue);color:#fff;border-radius:5px;font-size:12px;font-weight:800;letter-spacing:1px;transition:.2s}
+.btn:hover{background:var(--navy);transform:translateY(-2px)}
+.btn-orange{background:var(--orange);color:var(--deep)}
+.btn-outline{background:transparent;border:1px solid #ffffffa8}
+.menu-btn{display:none;border:0;background:none;color:var(--navy);font-size:27px;cursor:pointer}
+.hero{position:relative;min-height:680px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(4,37,55,.94),rgba(4,52,72,.72) 48%,rgba(4,52,72,.08)),url('https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=2000&q=85') center/cover;color:white}
+.hero-content{max-width:650px;padding:100px 0}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:2.8px;text-transform:uppercase;color:var(--cyan);margin-bottom:18px}
+.hero h1{font-family:'Manrope',sans-serif;font-size:clamp(45px,6.5vw,76px);line-height:1.08;font-weight:800;margin-bottom:23px;letter-spacing:-2.5px}
+.hero h1 span{color:var(--cyan)}
+.hero p{font-size:17px;color:#e0f2f5;max-width:530px;margin-bottom:30px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.hero-bottom{margin-top:55px;color:#c4e8ec;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+section{padding:88px 0}
+.section-heading{text-align:center;max-width:700px;margin:0 auto 45px}
+.section-heading .eyebrow{color:var(--blue)}
+.section-heading h2{font-family:'Manrope',sans-serif;font-size:clamp(32px,4vw,46px);font-weight:800;line-height:1.2;color:var(--navy);margin-bottom:14px;letter-spacing:-1.4px}
+.section-heading p{font-size:15px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about-photo{height:480px;position:relative}
+.about-photo img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.photo-stamp{position:absolute;right:-20px;bottom:25px;background:var(--cyan);color:var(--deep);padding:19px 23px;border-radius:7px;font-weight:800;font-size:14px}
+.about-copy .eyebrow{color:var(--blue)}
+.about-copy h2{font-family:'Manrope',sans-serif;font-size:42px;line-height:1.18;color:var(--navy);margin-bottom:20px;letter-spacing:-1px}
+.about-copy p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.text-link{display:inline-block;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1px;margin-top:13px;border-bottom:2px solid var(--cyan);padding-bottom:6px}
+.categories{background:var(--pale)}
+.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.category-card{background:#fff;border-radius:9px;overflow:hidden;box-shadow:0 8px 25px #073b5510}
+.category-card img{height:220px;width:100%;object-fit:cover;display:block}
+.category-content{padding:24px}
+.category-content h3{font-size:20px;color:var(--navy);margin-bottom:9px;font-weight:800}
+.category-content p{font-size:14px;color:var(--muted)}
+.category-note{font-size:12px;color:var(--muted);text-align:center;margin-top:25px}
+.features{background:var(--navy);color:#fff}
+.features .section-heading h2{color:#fff}
+.features .section-heading p{color:#c8e0e7}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature{border:1px solid #ffffff24;background:#ffffff0b;padding:27px 20px;border-radius:8px}
+.feature-icon{font-size:29px;color:var(--cyan);margin-bottom:15px}
+.feature h3{font-size:17px;margin-bottom:8px}
+.feature p{font-size:13px;color:#c7dce2}
+.care{background:#fff}
+.care-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.care-grid img{width:100%;height:440px;object-fit:cover;border-radius:10px}
+.care-copy h2{font-family:'Manrope',sans-serif;font-size:39px;line-height:1.2;color:var(--navy);margin-bottom:18px}
+.care-copy p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.care-list{list-style:none;margin-top:22px}
+.care-list li{padding:11px 0;border-bottom:1px solid #e6eff0;color:var(--ink);font-size:14px}
+.care-list li:before{content:"✓";color:var(--blue);font-weight:800;margin-right:12px}
+.gallery{background:#f3f9fa}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery-grid img{width:100%;height:220px;object-fit:cover;border-radius:6px;display:block;transition:.3s}
+.gallery-grid img:hover{transform:scale(1.025)}
+.gallery-note{text-align:center;color:var(--muted);font-size:11px;margin-top:20px}
+.cta-band{background:linear-gradient(120deg,#087fa5,#073b55);color:#fff;text-align:center;padding:75px 20px}
+.cta-band h2{font-family:'Manrope',sans-serif;font-size:clamp(31px,4vw,44px);margin-bottom:14px}
+.cta-band p{color:#d9f0f3;max-width:650px;margin:0 auto 25px}
+.contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}
+.contact-copy h2{font-family:'Manrope',sans-serif;font-size:42px;line-height:1.2;color:var(--navy);margin-bottom:15px}
+.contact-copy>p{color:var(--muted);margin-bottom:25px}
+.contact-row{display:flex;gap:15px;align-items:flex-start;margin:21px 0}
+.contact-icon{width:43px;height:43px;flex-shrink:0;border-radius:10px;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-size:19px}
+.contact-row strong{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--navy)}
+.contact-row span,.contact-row a{font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.map{width:100%;height:430px;border:0;border-radius:9px}
+.tech-promo{background:#eaf7f7;padding:75px 0}
+.tech-card{background:white;border-radius:12px;padding:50px;text-align:center;border:1px solid #d6e9e9}
+.tech-card .eyebrow{color:var(--blue)}
+.tech-card h2{font-family:'Manrope',sans-serif;font-size:clamp(32px,4vw,46px);color:var(--navy);margin-bottom:12px}
+.tech-card>p{max-width:720px;margin:0 auto 20px;color:var(--muted)}
+.price-box{background:#f1f9f9;padding:20px;margin:25px auto;max-width:600px;color:var(--navy)}
+.price-box strong{font-size:25px;color:var(--blue)}
+.benefits{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:22px auto 28px;max-width:800px}
+.benefits span{background:#eaf7f7;color:#315763;padding:9px 14px;border-radius:30px;font-size:12px}
+.tech-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.tech-actions .btn{margin:3px}
+.tech-actions .secondary{background:#eaf1f2;color:var(--navy)}
+footer{background:#062c40;color:#d2e6eb;padding:55px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px}
+footer h3{font-size:20px;color:white;margin-bottom:15px}
+footer p,footer a{font-size:13px;color:#b9d2d9}
+footer a:hover{color:var(--cyan)}
+.footer-links{display:grid;gap:9px}
+.footer-bottom{border-top:1px solid #315468;text-align:center;padding:24px 10px;font-size:12px;color:#b9d2d9}
+.footer-bottom a{color:var(--cyan);font-weight:800}
+.whatsapp{position:fixed;right:22px;bottom:22px;z-index:40;width:57px;height:57px;border-radius:50%;background:#25d366;color:white;display:grid;place-items:center;font-size:27px;box-shadow:0 5px 20px #0003}
+.popup{position:fixed;inset:0;background:#041e2cbd;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}
+.popup-card{max-width:490px;width:100%;background:white;padding:38px 34px;text-align:center;border-radius:12px;border-top:5px solid var(--cyan);box-shadow:0 20px 70px #0005}
+.popup-logo{width:53px;height:53px;border-radius:15px;background:var(--blue);color:white;display:grid;place-items:center;font-size:29px;margin:0 auto 17px}
+.popup-card h2{font-size:27px;color:var(--navy);margin-bottom:12px}
+.popup-card p{font-size:13px;color:var(--muted);margin-bottom:15px}
+.popup-card a{color:var(--blue);font-weight:800}
+.popup-card button{border:0;cursor:pointer;margin-top:10px}
+.popup-small{font-size:10px!important;margin-top:18px!important}
+@media(max-width:850px){
+ .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:25px 5%;flex-direction:column;align-items:flex-start;border-top:1px solid #edf2f2}
+ .nav-links.show{display:flex}
+ .menu-btn{display:block}
+ .nav>.btn{display:none}
+ .about-grid,.care-grid,.contact-grid{grid-template-columns:1fr}
+ .about-photo{height:400px}
+ .category-grid{grid-template-columns:repeat(2,1fr)}
+ .feature-grid{grid-template-columns:repeat(2,1fr)}
+ .map{height:350px}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ section{padding:65px 0}
+ .hero{min-height:580px}
+ .hero-content{padding:75px 0}
+ .hero h1{font-size:47px}
+ .hero p{font-size:15px}
+ .category-grid{grid-template-columns:1fr}
+ .feature-grid{grid-template-columns:1fr 1fr}
+ .gallery-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+ .gallery-grid img{height:160px}
+ .about-photo{height:330px}
+ .photo-stamp{right:0}
+ .about-copy h2,.care-copy h2,.contact-copy h2{font-size:33px}
+ .care-grid img{height:320px}
+ .tech-card{padding:30px 20px}
+ .footer-grid{grid-template-columns:1fr}
+ .popup-card{padding:30px 22px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">POOL SUPPLIES · POOL CARE · MAREEBA, QUEENSLAND</div>
+
+<header>
+ <div class="container nav">
+  <a href="#home" class="brand">
+   <span class="brand-icon">≈</span>
+   <span><strong>AQUAFIX</strong><small>Pool Shop · Mareeba</small></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#supplies">POOL SUPPLIES</a>
+   <a href="#care">POOL CARE</a>
+   <a href="#gallery">GALLERY</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+  <a class="btn" href="#contact">CONTACT US</a>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+ </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Your local pool shop in Mareeba</div>
+   <h1>Make Every Pool Day <span>Better.</span></h1>
+   <p>Looking after your swimming pool starts with the right supplies and the right advice. Connect with Aquafix Pool Shop in Mareeba for your pool-related enquiries.</p>
+   <div class="hero-actions">
+    <a class="btn btn-orange" href="#contact">VISIT AQUAFIX</a>
+    <a class="btn btn-outline" href="#supplies">EXPLORE POOL CARE</a>
+   </div>
+   <div class="hero-bottom">CLEAR WATER · BETTER POOL DAYS · LOCAL SERVICE</div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-photo">
+   <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1000&q=85" alt="Beautiful clear blue swimming pool" loading="lazy">
+   <div class="photo-stamp">Make a splash!</div>
+  </div>
+  <div class="about-copy">
+   <div class="eyebrow">Welcome to Aquafix</div>
+   <h2>Your Pool Care Destination in Mareeba.</h2>
+   <p>Aquafix Pool Shop is located at 71 Byrnes Street, Mareeba, Queensland, serving as a local point of contact for swimming pool supply enquiries.</p>
+   <p>Keeping a swimming pool in good condition involves regular attention, suitable products and an understanding of your pool's needs.</p>
+   <p>Whether you're looking for pool supplies or need to ask a question about pool care, contact Aquafix directly to discuss your requirements and product availability.</p>
+   <a href="#contact" class="text-link">FIND AQUAFIX POOL SHOP →</a>
+  </div>
+ </div>
+</section>
+
+<section class="categories" id="supplies">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Explore pool essentials</div>
+   <h2>Everything Starts With Good Pool Care</h2>
+   <p>Explore common swimming pool supply categories and contact the shop to check current stock and availability.</p>
+  </div>
+  <div class="category-grid">
+   <article class="category-card">
+    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=850&q=85" alt="Residential swimming pool" loading="lazy">
+    <div class="category-content"><h3>Pool Essentials</h3><p>Ask about everyday swimming pool supplies and products for maintaining your pool.</p></div>
+   </article>
+   <article class="category-card">
+    <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=850&q=85" alt="Swimming pool water" loading="lazy">
+    <div class="category-content"><h3>Water Care</h3><p>Discuss pool water care requirements and suitable products for your swimming pool.</p></div>
+   </article>
+   <article class="category-card">
+    <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=850&q=85" alt="Poolside outdoor living" loading="lazy">
+    <div class="category-content"><h3>Pool Accessories</h3><p>Enquire about accessories and practical items that support pool ownership.</p></div>
+   </article>
+   <article class="category-card">
+    <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=850&q=85" alt="Swimming pool with clean water" loading="lazy">
+    <div class="category-content"><h3>Pool Maintenance</h3><p>Find out about products and supplies that can help with regular pool upkeep.</p></div>
+   </article>
+   <article class="category-card">
+    <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=850&q=85" alt="Outdoor pool and water" loading="lazy">
+    <div class="category-content"><h3>Pool Equipment</h3><p>Ask the shop about equipment-related products and availability for your needs.</p></div>
+   </article>
+   <article class="category-card">
+    <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=850&q=85" alt="Poolside setting" loading="lazy">
+    <div class="category-content"><h3>Product Enquiries</h3><p>Contact Aquafix to ask about specific products, pricing and current stock.</p></div>
+   </article>
+  </div>
+  <p class="category-note">These are general pool-supply categories for website presentation, not a verified inventory or confirmed list of products stocked by Aquafix.</p>
+ </div>
+</section>
+
+<section class="features">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Enjoy your swimming pool</div>
+   <h2>Make Pool Ownership Easier</h2>
+   <p>Good pool habits can help you enjoy your outdoor space throughout the year.</p>
+  </div>
+  <div class="feature-grid">
+   <article class="feature"><div class="feature-icon">◉</div><h3>Regular Attention</h3><p>Make pool care part of your regular routine.</p></article>
+   <article class="feature"><div class="feature-icon">≈</div><h3>Water Awareness</h3><p>Keep track of your pool water condition and care needs.</p></article>
+   <article class="feature"><div class="feature-icon">✧</div><h3>Suitable Supplies</h3><p>Ask about products appropriate for your pool.</p></article>
+   <article class="feature"><div class="feature-icon">☀</div><h3>More Pool Time</h3><p>Enjoy your outdoor space and make the most of pool days.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="care" id="care">
+ <div class="container care-grid">
+  <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=1100&q=85" alt="Relaxing outdoor swimming pool" loading="lazy">
+  <div class="care-copy">
+   <div class="eyebrow">A little care goes a long way</div>
+   <h2>Look After Your Pool. Enjoy It More.</h2>
+   <p>Every pool has its own maintenance requirements. Establishing a consistent routine and choosing suitable products can make pool ownership more manageable.</p>
+   <p>If you have questions about products or supplies, get in touch with Aquafix Pool Shop to discuss what you need.</p>
+   <ul class="care-list">
+    <li>Keep a regular pool maintenance routine.</li>
+    <li>Monitor water condition regularly.</li>
+    <li>Use pool products according to their instructions.</li>
+    <li>Check product suitability before purchasing.</li>
+   </ul>
+   <a href="#contact" class="text-link">ASK AQUAFIX A QUESTION →</a>
+  </div>
+ </div>
+</section>
+
+<section class="gallery" id="gallery">
+ <div class="container">
+  <div class="section-heading">
+   <div class="eyebrow">Poolside inspiration</div>
+   <h2>Inspired by Better Pool Days</h2>
+   <p>Take a look at swimming pool settings and outdoor spaces that celebrate life by the water.</p>
+  </div>
+  <div class="gallery-grid">
+   <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=650&q=80" alt="Blue swimming pool" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=650&q=80" alt="Poolside setting" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=650&q=80" alt="Swimming pool outdoor area" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=650&q=80" alt="Home swimming pool" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=650&q=80" alt="Clear pool water" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=650&q=80" alt="Pool with blue water" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=650&q=80" alt="Outdoor pool lifestyle" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=650&q=80" alt="Poolside relaxation" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=650&q=80" alt="Residential pool" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=650&q=80" alt="Swimming pool water detail" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=650&q=80" alt="Swimming pool inspiration" loading="lazy">
+   <img src="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=650&q=80" alt="Poolside outdoor space" loading="lazy">
+  </div>
+  <p class="gallery-note">Images are illustrative stock photography and are not verified photographs of Aquafix Pool Shop or its premises.</p>
+ </div>
+</section>
+
+<section class="cta-band">
+ <div class="container">
+  <div class="eyebrow">Need pool supplies?</div>
+  <h2>Let's Talk About Your Pool.</h2>
+  <p>Contact Aquafix Pool Shop in Mareeba for product enquiries and information about available swimming pool supplies.</p>
+  <a class="btn btn-orange" href="tel:+61740921443">CALL AQUAFIX</a>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container">
+  <div class="contact-grid">
+   <div class="contact-copy">
+    <div class="eyebrow">Visit or get in touch</div>
+    <h2>Find Aquafix Pool Shop.</h2>
+    <p>Have a question about swimming pool supplies? Contact the shop directly.</p>
+    <div class="contact-row">
+     <div class="contact-icon">⌖</div>
+     <div><strong>Shop address</strong><span>71 Byrnes St,<br>Mareeba QLD 4880, Australia</span></div>
+    </div>
+    <div class="contact-row">
+     <div class="contact-icon">☎</div>
+     <div><strong>Phone</strong><a href="tel:+61740921443">+61 7 4092 1443</a></div>
+    </div>
+    <div class="contact-row">
+     <div class="contact-icon">↗</div>
+     <div><strong>Directions</strong><a href="https://www.google.com/maps/dir/?api=1&destination=-16.9904331,145.4221522" target="_blank" rel="noopener">Open directions in Google Maps</a></div>
+    </div>
+    <a class="btn" href="tel:+61740921443">CALL THE SHOP</a>
+   </div>
+   <iframe class="map" title="Map showing Aquafix Pool Shop in Mareeba" src="https://maps.google.com/maps?q=-16.9904331,145.4221522&z=17&output=embed" loading="lazy" allowfullscreen></iframe>
+  </div>
+ </div>
+</section>
+
+<section class="tech-promo">
+ <div class="container">
+  <div class="tech-card">
+   <div class="eyebrow">Give your business a digital presence</div>
+   <h2>LOVE THIS WEBSITE?</h2>
+   <p><strong>We Can Build A Similar Or Even Better Website For You.</strong> Get a professional website with your own custom domain, such as <strong>yourbusiness.com.au</strong>, and make it easier for customers to discover your business online.</p>
+   <div class="price-box">
+    <strong>Single page site starting A$299</strong> for first year<br>
+    Renewal <strong>60% OFF</strong>
+   </div>
+   <div class="benefits">
+    <span>✓ Custom domain</span>
+    <span>✓ Brand protection</span>
+    <span>✓ Brand awareness</span>
+    <span>✓ 24x7 online presence</span>
+    <span>✓ Booking & enquiry management</span>
+    <span>✓ Organic visibility</span>
+    <span>✓ Business credibility</span>
+    <span>✓ Mobile-friendly design</span>
+    <span>✓ More customer enquiries</span>
+   </div>
+   <div class="tech-actions">
+    <a class="btn" href="https://wa.me/61342361236" target="_blank" rel="noopener">BUILD MY WEBSITE</a>
+    <a class="btn secondary" href="https://technizen.com.au/pay299" target="_blank" rel="noopener">GET THIS TEMPLATE</a>
+    <a class="btn secondary" href="https://technizen.com.au/promo" target="_blank" rel="noopener">BROWSE OTHER TEMPLATES</a>
+   </div>
+   <p style="font-size:12px;margin-top:25px">Website solutions by <a href="https://technizen.com.au/" target="_blank" rel="noopener" style="color:#087fa5;font-weight:800">Technizen Solutions</a>.</p>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3>Aquafix Pool Shop</h3>
+    <p>Your local swimming pool supply store in Mareeba, Queensland. Contact the shop for pool-related product enquiries.</p>
+   </div>
+   <div>
+    <h3>Explore</h3>
+    <div class="footer-links">
+     <a href="#about">About Aquafix</a>
+     <a href="#supplies">Pool Supplies</a>
+     <a href="#care">Pool Care</a>
+     <a href="#gallery">Gallery</a>
+     <a href="#contact">Contact</a>
+    </div>
+   </div>
+   <div>
+    <h3>Contact</h3>
+    <div class="footer-links">
+     <a href="tel:+61740921443">+61 7 4092 1443</a>
+     <a href="#contact">71 Byrnes St, Mareeba QLD</a>
+     <a href="https://www.google.com/maps/dir/?api=1&destination=-16.9904331,145.4221522" target="_blank" rel="noopener">Get directions</a>
+    </div>
+   </div>
+  </div>
+
+  <div class="footer-bottom" id="7lbpme">
+
+    This sample website was developed by
+    <a href="https://technizen.in/">Technizen Solutions</a>.
+
+    <br><br>
+
+    Want a website like this for your business?
+    Contact Technizen Solutions.
+
+    <br><br>
+
+    © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+ </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/61342361236" target="_blank" rel="noopener" aria-label="Contact Technizen Solutions on WhatsApp">☏</a>
+
+<div class="popup" id="techPopup">
+ <div class="popup-card">
+  <div class="popup-logo">T</div>
+  <div class="eyebrow">Website concept preview</div>
+  <h2>Welcome to this Website Demo</h2>
+  <p>This sample website concept has been designed and developed by <strong>Technizen Solutions</strong> to demonstrate how a professional website could look for a business.</p>
+  <p>All rights reserved to <a href="https://technizen.com.au/" target="_blank" rel="noopener">Technizen Solutions</a>.</p>
+  <p>Want a similar website for your business? Contact us on <a href="https://wa.me/61342361236" target="_blank" rel="noopener">WhatsApp</a>.</p>
+  <button class="btn" onclick="closePopup()">CONTINUE TO WEBSITE</button>
+  <p class="popup-small">A sample website concept by Technizen Solutions · <a href="https://technizen.in/" target="_blank" rel="noopener">Visit our website</a></p>
+ </div>
+</div>
+
+<script>
+function closePopup(){
+ document.getElementById("techPopup").style.display="none";
+}
+document.getElementById("techPopup").addEventListener("click",function(e){
+ if(e.target===this){closePopup();}
+});
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("show");
+}
+document.querySelectorAll(".nav-links a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.getElementById("navLinks").classList.remove("show");
+ });
+});
+</script>
+
+</body>
+</html>
